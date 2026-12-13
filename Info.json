@@ -1,0 +1,2 @@
+{
+  "Dependencies": null,"Name":"QFWDModeifier_MapHelper","DisplayName":"地图助手","GameVersion":1.0,"Version":1.663,"Desc":"[作者]\r\n    清风无道\r\n[简介]\r\n这是一个方便游戏使用的MOD,不包含额外的内容.\n\n前置MOD:MOD版修改器。\n\n功能：\n1.实现对地图地形，植物，建筑，物品的简单拷贝。\n2.可读取拷贝的数据，实现地图搬移到另一个存档。\n[color=#FF0000]注意：\n1.写入地形后，需要先存档再重新读档！！！\n2.此MOD需放在“MOD版修改器”之后。\n[/color]\n\nBy[color=#FF0000]清风无道[/color]","Author":"清风无道","UIPackage":null,"ID":"1989988254","Flag":-282309409,"Tags":["Function","Usability","ExcludeRealmsHeaven"],"IncreasedDesc":"v1.663\n修复MOD次序引起的错误。","IsInsideCreat":false,"Previews":[],"ParentModInfo":null}
